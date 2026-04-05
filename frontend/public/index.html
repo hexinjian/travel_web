@@ -1,0 +1,28 @@
+<!--
+public/index.html 文件的用途：
+这是应用的HTML模板文件，是整个应用的入口HTML页面。
+主要特点：
+- 包含基本的HTML结构，如<html>、<head>、<body>标签
+- 在<head>中定义页面标题、字符编码、视口设置等
+- 在<body>中有一个<div id="app"></div>元素，这是Vue应用挂载的容器
+- 可以在这里引入外部CSS或JS文件
+- 页面加载时，Vue会将组件渲染到id为app的div中
+这个文件是静态的，不会随着Vue组件的变化而改变，是应用的基础模板。
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="<%= BASE_URL %>favicon.ico">
+    <title><%= htmlWebpackPlugin.options.title %></title>
+  </head>
+  <body>
+    <noscript>
+      <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+    </noscript>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+  </body>
+</html>
