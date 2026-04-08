@@ -1,11 +1,71 @@
-// src/router/index.js 文件的用途：
-// 这是路由配置文件，用于管理应用的页面导航和URL映射。
-// 主要功能：
-// 1. 定义应用的路由规则，将URL路径映射到对应的页面组件
-// 2. 配置路由模式（hash模式或history模式）
-// 3. 设置路由守卫，用于权限控制、页面跳转前的逻辑等
-// 4. 定义嵌套路由和动态路由
-// 例如：
-// - '/' 路径对应Home.vue组件
-// - '/destination/:id' 动态路由，对应目的地详情页面
-// 通过路由，用户可以在不同页面间导航，而不需要刷新整个页面，实现单页应用(SPA)的流畅体验。
+import { createRouter, createWebHistory } from 'vue-router'
+
+// 页面组件导入
+import Login from '@/views/Login.vue'
+import Register from '@/views/Register.vue'
+import Layout from '@/components/Layout.vue'
+import Home from '@/views/Home.vue'
+import Recommend from '@/views/Recommend.vue'
+import RoutePlanning from '@/views/RoutePlanning.vue'
+import Diary from '@/views/Diary.vue'
+import Companion from '@/views/Companion.vue'
+import Profile from '@/views/Profile.vue'
+
+// 路由配置数组
+const routes = [
+  {
+    path: '/login',
+    name: 'Login',
+    component: Login
+  },
+  {
+    path: '/register',
+    name: 'Register',
+    component: Register
+  },
+  {
+    path: '/',
+    component: Layout, // 使用布局组件作为父路由
+    children: [
+      {
+        path: '', // 默认路由，显示首页
+        name: 'Home',
+        component: Home
+      },
+      {
+        path: '/recommend', // 旅游推荐页面
+        name: 'Recommend',
+        component: Recommend
+      },
+      {
+        path: '/planning', // 旅游路线规划页面
+        name: 'RoutePlanning',
+        component: RoutePlanning
+      },
+      {
+        path: '/diary', // 旅行日记分享页面
+        name: 'Diary',
+        component: Diary
+      },
+      {
+        path: '/companion', // 旅游同伴招募页面
+        name: 'Companion',
+        component: Companion
+      },
+      {
+        path: '/profile', // 个人主页
+        name: 'Profile',
+        component: Profile
+      }
+    ]
+  }
+]
+
+// 创建路由实例
+const router = createRouter({
+  // 使用 HTML5 历史模式
+  history: createWebHistory(),
+  routes
+})
+
+export default router

@@ -1,21 +1,33 @@
-<!--
-src/App.vue 文件的用途：
-这是Vue应用的根组件文件，是整个应用的最顶层组件。所有其他组件都会在这个组件内部渲染。
-主要特点：
-- 使用Vue的单文件组件格式（.vue），包含模板、脚本和样式
-- 模板部分定义了应用的整体布局结构
-- 脚本部分可以定义组件的数据和方法
-- 样式部分定义组件的外观
-这个组件通常包含导航栏、侧边栏等全局元素，并为不同页面提供容器。路由切换时，不同的页面组件会在App.vue中显示。
--->
 <template>
-  <!-- 这里是模板部分 -->
+  <!-- 应用根组件 -->
+  <div id="app">
+    <!-- 路由视图，用于显示不同页面的内容 -->
+    <router-view />
+  </div>
 </template>
 
-<script>
-// 这里是脚本部分
+<script setup>
+// 这里可以添加应用级别的逻辑
 </script>
 
 <style>
-/* 这里是样式部分 */
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Microsoft YaHei', sans-serif;
+  background-color: #f5f7fa;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
 </style>

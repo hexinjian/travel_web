@@ -1,8 +1,27 @@
-// src/main.js 文件的用途：
-// 这是Vue应用的入口文件，是整个前端应用的起点。当用户打开网页时，首先执行这个文件。
-// 主要功能包括：
-// 1. 导入Vue框架和相关插件
-// 2. 创建Vue应用的根实例
-// 3. 配置应用的全局设置，如路由、状态管理等
-// 4. 将Vue实例挂载到HTML页面的指定元素上（通常是id为app的div）
-// 这个文件就像是应用的"启动器"，负责初始化和启动整个Vue应用。
+/* 入口文件 */
+import { createApp } from 'vue'
+import { createPinia } from 'pinia'
+import ElementPlus from 'element-plus'
+import 'element-plus/dist/index.css'
+import zhCn from 'element-plus/es/locale/lang/zh-cn'
+
+import App from './App.vue'
+import router from './router'
+import '@/assets/styles/index.css'
+
+// 创建 Vue 应用实例
+const app = createApp(App)
+
+// 使用状态管理
+app.use(createPinia())
+
+// 使用路由
+app.use(router)
+
+// 使用 Element Plus 组件库
+app.use(ElementPlus, {
+  locale: zhCn, // 配置中文语言包
+})
+
+// 挂载应用到 DOM
+app.mount('#app')
