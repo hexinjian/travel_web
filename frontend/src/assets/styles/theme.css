@@ -1,0 +1,104 @@
+/* 主题配置文件 */
+/* 这里可以自定义 Element Plus 主题 */
+
+:root {
+  /* 主色调 */
+  --el-color-primary: #409eff;
+  --el-color-primary-light-3: #66b1ff;
+  --el-color-primary-light-5: #90cfff;
+  --el-color-primary-light-7: #b9ddff;
+  --el-color-primary-light-8: #d3e8ff;
+  --el-color-primary-light-9: #eaf2ff;
+  --el-color-primary-dark-2: #337ecc;
+  
+  /* 成功色 */
+  --el-color-success: #67c23a;
+  --el-color-success-light-3: #85ce61;
+  --el-color-success-light-5: #a7da84;
+  --el-color-success-light-7: #c8e6a6;
+  --el-color-success-light-8: #d8f0c0;
+  --el-color-success-light-9: #ecf5da;
+  --el-color-success-dark-2: #55a332;
+  
+  /* 警告色 */
+  --el-color-warning: #e6a23c;
+  --el-color-warning-light-3: #eeb95c;
+  --el-color-warning-light-5: #f4cf7d;
+  --el-color-warning-light-7: #fae69e;
+  --el-color-warning-light-8: #fdf0b4;
+  --el-color-warning-light-9: #fef8cc;
+  --el-color-warning-dark-2: #c68e2e;
+  
+  /* 危险色 */
+  --el-color-danger: #f56c6c;
+  --el-color-danger-light-3: #f78989;
+  --el-color-danger-light-5: #f9abab;
+  --el-color-danger-light-7: #fbcaca;
+  --el-color-danger-light-8: #fcdada;
+  --el-color-danger-light-9: #fdeeee;
+  --el-color-danger-dark-2: #dd5b5b;
+  
+  /* 信息色 */
+  --el-color-info: #909399;
+  --el-color-info-light-3: #a6a9ad;
+  --el-color-info-light-5: #bcbfc3;
+  --el-color-info-light-7: #d2d5d9;
+  --el-color-info-light-8: #dde0e3;
+  --el-color-info-light-9: #e8e9eb;
+  --el-color-info-dark-2: #7f8286;
+}
+
+/* 主题色变量 */
+.theme-primary {
+  --el-color-primary: var(--el-color-primary);
+  --el-color-primary-light-3: var(--el-color-primary-light-3);
+  --el-color-primary-light-5: var(--el-color-primary-light-5);
+  --el-color-primary-light-7: var(--el-color-primary-light-7);
+  --el-color-primary-light-8: var(--el-color-primary-light-8);
+  --el-color-primary-light-9: var(--el-color-primary-light-9);
+  --el-color-primary-dark-2: var(--el-color-primary-dark-2);
+}
+
+/* 成功主题 */
+.theme-success {
+  --el-color-success: var(--el-color-success);
+  --el-color-success-light-3: var(--el-color-success-light-3);
+  --el-color-success-light-5: var(--el-color-success-light-5);
+  --el-color-success-light-7: var(--el-color-success-light-7);
+  --el-color-success-light-8: var(--el-color-success-light-8);
+  --el-color-success-light-9: var(--el-color-success-light-9);
+  --el-color-success-dark-2: var(--el-color-success-dark-2);
+}
+
+/* 警告主题 */
+.theme-warning {
+  --el-color-warning: var(--el-color-warning);
+  --el-color-warning-light-3: var(--el-color-warning-light-3);
+  --el-color-warning-light-5: var(--el-color-warning-light-5);
+  --el-color-warning-light-7: var(--el-color-warning-light-7);
+  --el-color-warning-light-8: var(--el-color-warning-light-8);
+  --el-color-warning-light-9: var(--el-color-warning-light-9);
+  --el-color-warning-dark-2: var(--el-color-warning-dark-2);
+}
+
+/* 危险主题 */
+.theme-danger {
+  --el-color-danger: var(--el-color-danger);
+  --el-color-danger-light-3: var(--el-color-danger-light-3);
+  --el-color-danger-light-5: var(--el-color-danger-light-5);
+  --el-color-danger-light-7: var(--el-color-danger-light-7);
+  --el-color-danger-light-8: var(--el-color-danger-light-8);
+  --el-color-danger-light-9: var(--el-color-danger-light-9);
+  --el-color-danger-dark-2: var(--el-color-danger-dark-2);
+}
+
+/* 信息主题 */
+.theme-info {
+  --el-color-info: var(--el-color-info);
+  --el-color-info-light-3: var(--el-color-info-light-3);
+  --el-color-info-light-5: var(--el-color-info-light-5);
+  --el-color-info-light-7: var(--el-color-info-light-7);
+  --el-color-info-light-8: var(--el-color-info-light-8);
+  --el-color-info-light-9: var(--el-color-info-light-9);
+  --el-color-info-dark-2: var(--el-color-info-dark-2);
+}
