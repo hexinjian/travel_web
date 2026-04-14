@@ -12,5 +12,12 @@ class Config:
     DB_PASSWORD_ENCODED = urllib.parse.quote_plus(DB_PASSWORD)
     SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or f'mysql+pymysql://root:{DB_PASSWORD_ENCODED}@localhost:3306/travel_db'
     SQLALCHEMY_TRACK_MODIFICATIONS = False
+    SQLALCHEMY_ENGINE_OPTIONS = {
+        'connect_args': {
+            'ssl': {
+                'ssl_mode': 'VERIFY_IDENTITY'
+            }
+        }
+    } if 'tidbcloud.com' in SQLALCHEMY_DATABASE_URI else {}
     UPLOAD_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uploads')
     MAX_CONTENT_LENGTH = 16 * 1024 * 1024
